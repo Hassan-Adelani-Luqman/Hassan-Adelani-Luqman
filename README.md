@@ -20,7 +20,7 @@ I’m highly motivated to contribute to **AI research, startup innovation, and h
 
 ---
 
-## 🎯 Career Focus (Internship Ready)  
+## 🎯 Career Focus 
 
 - 🤖 AI Engineering & Machine Learning Internships  
 - 💻 Fullstack Software Engineering Roles  
